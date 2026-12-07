@@ -1,0 +1,27 @@
+## Visual Studio / VS Code Cache e impostazioni utente
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Artifact di compilazione .NET (Vengono rigenerati con dotnet build)
+bin/
+obj/
+PublishOutput/
+
+## Database locali (SQLite)
+# Esclude il file del database e i suoi file temporanei di log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+## Segreti e Configurazioni Locali
+# Protegge le chiavi JWT e le stringhe di connessione di sviluppo
+appsettings.Development.json
+
+## Log del sistema
+*.log
