@@ -1,7 +1,6 @@
 using BookStoreApi.Data;
 using BookStoreApi.DTOs;
 using BookStoreApi.Models;
-using FluentValidation;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
